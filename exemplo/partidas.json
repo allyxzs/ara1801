@@ -1,0 +1,43 @@
+{
+  "now": "07:42",
+  "lines": [
+    {
+      "line": "101",
+      "destination": "Centro",
+      "first": "05:30",
+      "last": "23:40",
+      "headway_min": 10
+    },
+    {
+      "line": "204",
+      "destination": "Universidade",
+      "first": "05:45",
+      "last": "23:15",
+      "headway_min": 15
+    },
+    {
+      "line": "310",
+      "destination": "Rodoviária",
+      "first": "06:00",
+      "last": "22:30",
+      "headway_min": 12,
+      "extra": [
+        "07:03"
+      ]
+    },
+    {
+      "line": "412",
+      "destination": "Bairro Alto",
+      "first": "05:20",
+      "last": "23:50",
+      "headway_min": 20
+    },
+    {
+      "line": "518",
+      "destination": "Campus",
+      "first": "06:10",
+      "last": "22:10",
+      "headway_min": 30
+    }
+  ]
+}
